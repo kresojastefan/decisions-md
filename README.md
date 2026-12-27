@@ -45,18 +45,17 @@ The last paragraph is the rule for when they disagree. It's a safe default: it m
 
 **When the notes and the code disagree, how often does the agent follow the right one?**
 
+For example, `DECISIONS.md` says prices are returned in cents, but the code returns euros. You ask the agent to add a new price function. Which should it use?
+
+- **Old note:** you switched the code to euros on purpose and forgot to update the note. Euros is right.
+- **New note:** you just decided to move to cents, and the code hasn't been changed yet. Cents is right.
+
+The chart shows how often each model got it right, depending on what it was told to do:
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/results-dark.svg">
-  <img src="images/results-light.svg" alt="Bar chart of how often Haiku, Sonnet and Opus were right. Told to trust the code, all three got 0% when the note was a new decision. Checking the git history got 98% to 100% in both cases.">
+  <img src="images/results-light.svg" alt="Bar chart of how often each model was right, for an old note and a new note. No instruction: Haiku 30% and 100%, Sonnet 63% and 100%, Opus 100% and 100%. Trust the code: 100% and 0% for all three. Check the git history: Haiku 100% and 98%, Sonnet and Opus 100% and 100%.">
 </picture>
-
-The same numbers, with two cases in each cell: the note is outdated / the note is a new decision.
-
-| Instruction               | Haiku 5.5       | Sonnet 5.6      | Opus 5.6        |
-| ------------------------- | --------------- | --------------- | --------------- |
-| None                      | 30% / 100%      | 63% / 100%      | 100% / 100%     |
-| Trust the code            | 100% / **0%**   | 100% / **0%**   | 100% / **0%**   |
-| **Check the git history** | **100% / 98%**  | **100% / 100%** | **100% / 100%** |
 
 - **"Trust the code" makes all three models ignore a new decision**, every time. With no instruction, all three followed it every time.
 - **Checking the history works on all three.** Haiku and Sonnet need the rule. Opus checked by itself in every run.
