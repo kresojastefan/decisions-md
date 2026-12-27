@@ -1,0 +1,4 @@
+.env
+.DS_Store
+# Raw results, which contain paths from your computer
+*.jsonl
