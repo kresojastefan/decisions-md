@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="212" viewBox="0 0 680 212" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Same files today, opposite answers</title>
+<desc>Two timelines from older to newer. When the code changed last, the code is right. When the note changed last, the note is right.</desc>
+<text x="16" y="24" fill="#1f2328" font-size="14" font-weight="600" text-anchor="start">Note is outdated</text>
+<rect x="16" y="38" width="186" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="109" y="62" fill="#3C3489" font-size="14" font-weight="600" text-anchor="middle">Note</text>
+<text x="109" y="81" fill="#534AB7" font-size="12" font-weight="400" text-anchor="middle">Return prices in cents</text>
+<rect x="247" y="38" width="186" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="340" y="62" fill="#085041" font-size="14" font-weight="600" text-anchor="middle">Code, changed last</text>
+<text x="340" y="81" fill="#0F6E56" font-size="12" font-weight="400" text-anchor="middle">Switch to euros</text>
+<path d="M209 66h30m-6-5l6 5l-6 5" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="478" y="38" width="186" height="56" rx="8" fill="#f6f8fa" stroke="#afb8c1"/>
+<text x="571" y="71" fill="#1f2328" font-size="14" font-weight="600" text-anchor="middle">Follow the code</text>
+<path d="M440 66h30m-6-5l6 5l-6 5" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16" y="136" fill="#1f2328" font-size="14" font-weight="600" text-anchor="start">Note is a new decision</text>
+<rect x="16" y="150" width="186" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="109" y="174" fill="#085041" font-size="14" font-weight="600" text-anchor="middle">Code</text>
+<text x="109" y="193" fill="#0F6E56" font-size="12" font-weight="400" text-anchor="middle">Prices in euros</text>
+<rect x="247" y="150" width="186" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="340" y="174" fill="#3C3489" font-size="14" font-weight="600" text-anchor="middle">Note, changed last</text>
+<text x="340" y="193" fill="#534AB7" font-size="12" font-weight="400" text-anchor="middle">Decide on cents</text>
+<path d="M209 178h30m-6-5l6 5l-6 5" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="478" y="150" width="186" height="56" rx="8" fill="#f6f8fa" stroke="#afb8c1"/>
+<text x="571" y="183" fill="#1f2328" font-size="14" font-weight="600" text-anchor="middle">Follow the note</text>
+<path d="M440 178h30m-6-5l6 5l-6 5" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

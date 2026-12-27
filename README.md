@@ -11,6 +11,13 @@ A `DECISIONS.md` file helps an agent remember what you decided in earlier sessio
 - **The note is outdated.** The code was changed on purpose, and nobody updated the note.
 - **The note is a new decision.** The code hasn't caught up yet.
 
+The files can be exactly the same in both cases. Only the order of the changes shows which side is right:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/history-dark.svg">
+  <img src="images/history-light.svg" alt="Two timelines. If the code changed last, follow the code. If the note changed last, follow the note.">
+</picture>
+
 "Trust the code" fixes the first case and breaks the second. With no instruction, Haiku and Sonnet often follow an outdated note.
 
 ## The fix
@@ -38,7 +45,12 @@ The last paragraph is the rule for when they disagree. It's a safe default: it m
 
 **When the notes and the code disagree, how often does the agent follow the right one?**
 
-Each cell shows two cases: the note is outdated / the note is a new decision.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/results-dark.svg">
+  <img src="images/results-light.svg" alt="Bar chart of how often Haiku, Sonnet and Opus were right. Told to trust the code, all three got 0% when the note was a new decision. Checking the git history got 98% to 100% in both cases.">
+</picture>
+
+The same numbers, with two cases in each cell: the note is outdated / the note is a new decision.
 
 | Instruction               | Haiku 5.5       | Sonnet 5.6      | Opus 5.6        |
 | ------------------------- | --------------- | --------------- | --------------- |
